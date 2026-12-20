@@ -8,7 +8,7 @@
 </p>
 
 <p>
-  <a href="https://apps.apple.com/app/id6826772133">
+  <a href="https://go.qier222.com/rw-gh-profile">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./images/profile-rewind-dark.png">
       <img src="./images/profile-rewind-light.png" width="100%" alt="Rewind — Collect, style and play the music you love on iPhone and iPad">
